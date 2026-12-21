@@ -4,9 +4,9 @@ Writes one beginner DIY perfume recipe (max 1000 characters) built only
 from the public Good Girl notes to /output/entry.txt.
 """
 
-RECIPE = """Good Girl, Inspired - Kitchen Perfumery (50 g, 20% parfum)
-Notes only: the 7 public Good Girl notes, as oils/absolutes. Perfumer's alcohol is the scentless carrier.
-Weigh on a 0.1 g kitchen scale into a glass beaker:
+RECIPE = """Good Girl Inspired - Kitchen Perfumery (50 g, 20% parfum)
+Only the 7 public notes below, as oils/absolutes (not raw beans). Perfumer's alcohol is the scentless carrier.
+Weigh on a 0.1 g scale, clean glass beaker:
 Tuberose 2.4 g
 Jasmine sambac 1.8 g
 Almond 1.4 g
@@ -14,14 +14,14 @@ Coffee 1.2 g
 Vanilla 1.2 g
 Tonka bean 1.1 g
 Cacao 0.9 g
-Total 10.0 g: tuberose-jasmine heart bright and floral, coffee-cacao warm in the middle, almond-tonka-vanilla sweet at the base.
-1) Base first: almond, vanilla, tonka. Stir 30 sec.
-2) Add tuberose and jasmine sambac. Stir.
-3) Add coffee and cacao last. Stir until even.
+Total 10.0 g: tuberose-jasmine bright floral heart, coffee-cacao warm middle, almond-tonka-vanilla sweet base.
+1) Base first: almond, vanilla, tonka. Stir 30 sec, clean spoon.
+2) Add tuberose + jasmine sambac. Stir 30 sec.
+3) Add coffee + cacao last, so they do not dominate. Stir until even.
 4) Add 40.0 g perfumer's alcohol. Stir gently 1 minute.
-5) Pour into a dark 50 ml spray bottle, cap, label the date.
-Maceration: rest in a cool, dark cupboard 21 days. Shake daily for 7 days, then leave still. Smell day 14; ready day 21.
-Safety: patch-test first: 1 spray on inner elbow, wait 24 hours; stop if red, itchy or burning. Never use undiluted oils on skin; keep from eyes, flames, children.
+5) Funnel into a dark 50 ml spray bottle. Cap; label name + date.
+Macerate cool and dark 21 days. Shake daily days 1-7, then leave still. Smell day 14; use from day 21.
+Safety: patch test: 1 spray, inner elbow, wait 24 h; stop if red, itchy or burning. Never use undiluted oils on skin. Keep from eyes, flames, children.
 """
 
 
